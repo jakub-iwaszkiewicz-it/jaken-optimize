@@ -1,0 +1,20 @@
+# Do not commit private evidence or recovery material
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.bek
+*.evtx
+*.log
+*.dmp
+*.etl
+*.zip
+*.bak
+private/
+raw-evidence/
+raw-benchmarks/
+reports/
+backups/
+.DS_Store
