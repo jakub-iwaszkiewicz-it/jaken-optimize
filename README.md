@@ -1,6 +1,8 @@
 # JAKEN OPTIMIZE
 
-**Windows endpoint optimization, diagnostics & PowerShell automation**
+I used AI guidance during troubleshooting. The PowerShell examples were prepared with AI after the maintenance work and have not yet been run on Windows. The case records configuration checks and a workload sample.
+
+**Windows maintenance, configuration checks and diagnostic examples**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square)
